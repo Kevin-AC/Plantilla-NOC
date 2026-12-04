@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@theme {
+  /* Superficies y fondos */
+  --color-nexus-void: #070B0E;
+  --color-nexus-panel: #0E161E;
+  --color-nexus-input: #151E26;
+  --color-nexus-border: #25323D;
+
+  /* Acentos neón */
+  --color-nexus-lime: #A6E22E;
+  --color-nexus-lime-bright: #B8F23C;
+
+  /* Tipografía y estados */
+  --color-nexus-ink: #E6EEF3;
+  --color-nexus-muted: #8C9BA5;
+  --color-nexus-subtle: #5A6872;
+}
+
