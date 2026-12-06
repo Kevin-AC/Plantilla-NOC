@@ -21,8 +21,8 @@ export function PreviewPanel({ text, copied, onCopy, onReset }) {
                 </div>
 
                 {/* Bloque de salida */}
-                <div className="bg-nexus-input border border-nexus-border p-4 min-h-[240px]">
-                    <pre className="whitespace-pre-wrap break-words text-sm text-nexus-ink leading-relaxed font-mono">
+                <div className="bg-nexus-input border border-nexus-border p-4 min-h-60">
+                    <pre className="whitespace-pre-wrap wrap-break-word text-sm text-nexus-ink leading-relaxed font-mono">
                         {text}
                     </pre>
                 </div>

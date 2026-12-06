@@ -1,4 +1,4 @@
-export default function NewOperatorForm({ formData, copied, onChange, onCopy }) {
+export default function CrearCasoForm({ formData,  onChange, onCopy }) {
     const handleSubmit = async (e) => {
         e.preventDefault();
         await onCopy();
@@ -19,8 +19,8 @@ export default function NewOperatorForm({ formData, copied, onChange, onCopy }) 
 
             {/* Encabezado */}
             <div className="flex items-center justify-between text-xs tracking-[0.16em] uppercase pb-4 mb-6 border-b border-nexus-border">
-                <span className="text-nexus-ink font-medium">Plantilla Cierre</span>
-                <span className="text-nexus-subtle text-[11px]">NOC // IP-RAM</span>
+                <span className="text-nexus-ink font-medium">Plantilla Crear Caso</span>
+                <span className="text-nexus-subtle text-[11px]">NOC // IP-RAN</span>
             </div>
 
             <form onSubmit={handleSubmit} className="space-y-4">
@@ -36,7 +36,6 @@ export default function NewOperatorForm({ formData, copied, onChange, onCopy }) 
                         id="sitio"
                         name="sitio"
                         type="text"
-                        required
                         placeholder="S1234"
                         value={formData.sitio}
                         onChange={onChange}
@@ -56,7 +55,6 @@ export default function NewOperatorForm({ formData, copied, onChange, onCopy }) 
                         id="anillo"
                         name="anillo"
                         type="text"
-                        required
                         placeholder="ANILLO-SUR-02"
                         value={formData.anillo}
                         onChange={onChange}
@@ -76,7 +74,6 @@ export default function NewOperatorForm({ formData, copied, onChange, onCopy }) 
                         id="ciudad"
                         name="ciudad"
                         type="text"
-                        required
                         placeholder="Medellín"
                         value={formData.ciudad}
                         onChange={onChange}
@@ -96,7 +93,6 @@ export default function NewOperatorForm({ formData, copied, onChange, onCopy }) 
                         id="nombreSitio"
                         name="nombreSitio"
                         type="text"
-                        required
                         placeholder="Estación Central"
                         value={formData.nombreSitio}
                         onChange={onChange}
@@ -116,7 +112,6 @@ export default function NewOperatorForm({ formData, copied, onChange, onCopy }) 
                         id="ipEquipo"
                         name="ipEquipo"
                         type="text"
-                        required
                         placeholder="172.16.45.10"
                         value={formData.ipEquipo}
                         onChange={onChange}
@@ -124,13 +119,7 @@ export default function NewOperatorForm({ formData, copied, onChange, onCopy }) 
                     />
                 </div>
 
-                {/* Enviar y copiar */}
-                <button
-                    type="submit"
-                    className="w-full bg-nexus-lime hover:bg-nexus-lime-bright text-nexus-void font-semibold text-xs tracking-[0.18em] uppercase py-3.5 mt-2 transition-colors cursor-pointer"
-                >
-                    {copied ? "Copiado ✓" : "Copiar"}
-                </button>
+               
             </form>
         </div>
     );
